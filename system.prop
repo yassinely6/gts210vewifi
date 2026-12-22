@@ -14,3 +14,6 @@ ro.surface_flinger.primary_display_orientation=270
 
 # Radio
 ro.radio.noril=yes
+
+# Rotate offline charger UI to portrait
+ro.minui.default_rotation=ROTATION_LEFT
